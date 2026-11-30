@@ -772,35 +772,5 @@
         0
       ]
     }
-  ],
-  "skipped": [
-    {
-      "ingredient": "ALB",
-      "why": "its file cannot be read: No source fetches pdb entries here."
-    },
-    {
-      "ingredient": "IgG",
-      "why": "its file cannot be read: No source fetches pdb entries here."
-    },
-    {
-      "ingredient": "IgA",
-      "why": "its file cannot be read: No source fetches pdb entries here."
-    },
-    {
-      "ingredient": "FG",
-      "why": "its file cannot be read: No source fetches pdb entries here."
-    },
-    {
-      "ingredient": "SERPINA1",
-      "why": "its file cannot be read: No source fetches pdb entries here."
-    },
-    {
-      "ingredient": "AGO2",
-      "why": "its file cannot be read: No source fetches pdb entries here."
-    },
-    {
-      "ingredient": "catalase",
-      "why": "its file cannot be read: No source fetches pdb entries here."
-    }
   ]
 }
