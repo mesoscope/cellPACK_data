@@ -1,0 +1,806 @@
+{
+  "note": "Atoms turned about `center` (the point drawn at a copy, in the source file's frame) and shifted by `translation`, written centred on it: translation + R·(atom − center). Use the file with :anchor origin to draw the aligned pose, turn and shift; with :anchor centroid (the default) a copy shows the turn only.",
+  "structures": [
+    {
+      "file": "TF.bcif",
+      "ingredient": "TF",
+      "label": "Serotransferrin",
+      "source": "/data/s-3v83_nG.pdb",
+      "anchor": "centroid",
+      "center": [
+        -52.944,
+        14.59,
+        -29.973
+      ],
+      "atoms": 5825,
+      "translation": [
+        5.44,
+        2.2,
+        1.3
+      ],
+      "euler": [
+        -177.325,
+        -22.727,
+        91.445
+      ]
+    },
+    {
+      "file": "HP.bcif",
+      "ingredient": "HP",
+      "label": "Haptoglobin",
+      "source": "/data/s-4x0l_nG.pdb",
+      "anchor": "centroid",
+      "center": [
+        33.813,
+        -17.314,
+        -8.914
+      ],
+      "atoms": 4864,
+      "translation": [
+        2.66,
+        0.58,
+        0.02
+      ],
+      "euler": [
+        -65.392,
+        -15.317,
+        -58.715
+      ]
+    },
+    {
+      "file": "HPX.bcif",
+      "ingredient": "HPX",
+      "label": "Hemopexin",
+      "source": "/data/s-1qjs_nG.pdb",
+      "anchor": "centroid",
+      "center": [
+        -21.672,
+        13.36,
+        17.819
+      ],
+      "atoms": 3886,
+      "translation": [
+        -4.62,
+        -8.19,
+        1.24
+      ],
+      "euler": [
+        -120.551,
+        -7.388,
+        -121.199
+      ]
+    },
+    {
+      "file": "ITG.bcif",
+      "ingredient": "ITG",
+      "label": "ITG",
+      "source": "https://mesoscope.scripps.edu/explorer/examples/cellpack_feb2024_exosome.bcif",
+      "chains": [
+        "AP"
+      ],
+      "anchor": "centroid",
+      "center": [
+        -19.131,
+        10.359,
+        65.251
+      ],
+      "atoms": 20128,
+      "translation": [
+        3.42,
+        0.62,
+        6.48
+      ],
+      "euler": [
+        0.763,
+        -2.992,
+        -166.793
+      ]
+    },
+    {
+      "file": "RAB5A.bcif",
+      "ingredient": "RAB5A",
+      "label": "RAB5A",
+      "source": "https://mesoscope.scripps.edu/explorer/examples/cellpack_feb2024_exosome.bcif",
+      "chains": [
+        "AQ"
+      ],
+      "anchor": "centroid",
+      "center": [
+        -1,
+        10,
+        -31
+      ],
+      "atoms": 1395,
+      "translation": [
+        -1.09,
+        -0.31,
+        -7.06
+      ],
+      "euler": [
+        -34.686,
+        78.12,
+        82.309
+      ]
+    },
+    {
+      "file": "RAB7A.bcif",
+      "ingredient": "RAB7A",
+      "label": "RAB7A",
+      "source": "https://mesoscope.scripps.edu/explorer/examples/cellpack_feb2024_exosome.bcif",
+      "chains": [
+        "AR"
+      ],
+      "anchor": "centroid",
+      "center": [
+        1,
+        0,
+        -28
+      ],
+      "atoms": 1521,
+      "translation": [
+        0.24,
+        -0.36,
+        -5.06
+      ],
+      "euler": [
+        -166.989,
+        63.473,
+        -132.316
+      ]
+    },
+    {
+      "file": "Gprotein.bcif",
+      "ingredient": "Gprotein",
+      "label": "Gprotein",
+      "source": "https://mesoscope.scripps.edu/explorer/examples/cellpack_feb2024_exosome.bcif",
+      "chains": [
+        "AS"
+      ],
+      "anchor": "centroid",
+      "center": [
+        0,
+        -2,
+        -40
+      ],
+      "atoms": 5808,
+      "translation": [
+        -2.32,
+        -1.09,
+        -21.72
+      ],
+      "euler": [
+        3.863,
+        20.658,
+        -127.696
+      ]
+    },
+    {
+      "file": "HLAI.bcif",
+      "ingredient": "HLAI",
+      "label": "HLAI",
+      "source": "https://mesoscope.scripps.edu/explorer/examples/cellpack_feb2024_exosome.bcif",
+      "chains": [
+        "AT"
+      ],
+      "anchor": "centroid",
+      "center": [
+        0,
+        0,
+        -37
+      ],
+      "atoms": 7420,
+      "translation": [
+        -1.92,
+        1.05,
+        22.24
+      ],
+      "euler": [
+        175.538,
+        11.881,
+        121.692
+      ]
+    },
+    {
+      "file": "HLAII.bcif",
+      "ingredient": "HLAII",
+      "label": "HLAII",
+      "source": "https://mesoscope.scripps.edu/explorer/examples/cellpack_feb2024_exosome.bcif",
+      "chains": [
+        "AU"
+      ],
+      "anchor": "centroid",
+      "center": [
+        0,
+        0,
+        -50
+      ],
+      "atoms": 3551,
+      "translation": [
+        -5.69,
+        -0.74,
+        -0.03
+      ],
+      "euler": [
+        178.023,
+        11.173,
+        27.77
+      ]
+    },
+    {
+      "file": "HSP90AA1.bcif",
+      "ingredient": "HSP90AA1",
+      "label": "HSP90AA1",
+      "source": "https://mesoscope.scripps.edu/explorer/examples/cellpack_feb2024_exosome.bcif",
+      "chains": [
+        "AV"
+      ],
+      "anchor": "centroid",
+      "center": [
+        -0.001,
+        0,
+        0
+      ],
+      "atoms": 11906,
+      "translation": [
+        0.85,
+        -0.56,
+        9.92
+      ],
+      "euler": [
+        -45.973,
+        84.151,
+        146.33
+      ]
+    },
+    {
+      "file": "HSP90AB1.bcif",
+      "ingredient": "HSP90AB1",
+      "label": "HSP90AB1",
+      "source": "https://mesoscope.scripps.edu/explorer/examples/cellpack_feb2024_exosome.bcif",
+      "chains": [
+        "AW"
+      ],
+      "anchor": "centroid",
+      "center": [
+        -0.001,
+        0,
+        0
+      ],
+      "atoms": 11906,
+      "translation": [
+        -2.34,
+        -1.57,
+        10.03
+      ],
+      "euler": [
+        -27.032,
+        81.808,
+        -47.456
+      ]
+    },
+    {
+      "file": "HSPA8.bcif",
+      "ingredient": "HSPA8",
+      "label": "HSPA8",
+      "source": "https://mesoscope.scripps.edu/explorer/examples/cellpack_feb2024_exosome.bcif",
+      "chains": [
+        "AX"
+      ],
+      "anchor": "centroid",
+      "center": [
+        0,
+        0,
+        0
+      ],
+      "atoms": 4577,
+      "translation": [
+        -5.35,
+        -0.32,
+        -1.05
+      ],
+      "euler": [
+        96.736,
+        74.544,
+        -151.456
+      ]
+    },
+    {
+      "file": "ENO1.bcif",
+      "ingredient": "ENO1",
+      "label": "ENO1",
+      "source": "https://mesoscope.scripps.edu/explorer/examples/cellpack_feb2024_exosome.bcif",
+      "chains": [
+        "AY"
+      ],
+      "anchor": "centroid",
+      "center": [
+        0,
+        0,
+        0
+      ],
+      "atoms": 6608,
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "euler": [
+        178.42,
+        47.343,
+        12.604
+      ]
+    },
+    {
+      "file": "PKM.bcif",
+      "ingredient": "PKM",
+      "label": "PKM",
+      "source": "https://mesoscope.scripps.edu/explorer/examples/cellpack_feb2024_exosome.bcif",
+      "chains": [
+        "AZ"
+      ],
+      "anchor": "centroid",
+      "center": [
+        0,
+        0,
+        0
+      ],
+      "atoms": 16271,
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "euler": [
+        -124.475,
+        16.815,
+        29.633
+      ]
+    },
+    {
+      "file": "LDHA.bcif",
+      "ingredient": "LDHA",
+      "label": "LDHA",
+      "source": "https://mesoscope.scripps.edu/explorer/examples/cellpack_feb2024_exosome.bcif",
+      "chains": [
+        "Aa"
+      ],
+      "anchor": "centroid",
+      "center": [
+        0,
+        0,
+        0
+      ],
+      "atoms": 10642,
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "euler": [
+        17.326,
+        46.094,
+        -5.374
+      ]
+    },
+    {
+      "file": "PGK1.bcif",
+      "ingredient": "PGK1",
+      "label": "PGK1",
+      "source": "https://mesoscope.scripps.edu/explorer/examples/cellpack_feb2024_exosome.bcif",
+      "chains": [
+        "Ac"
+      ],
+      "anchor": "centroid",
+      "center": [
+        0,
+        0,
+        0
+      ],
+      "atoms": 3212,
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "euler": [
+        43.045,
+        7.296,
+        -102.216
+      ]
+    },
+    {
+      "file": "GAPDH.bcif",
+      "ingredient": "GAPDH",
+      "label": "GAPDH",
+      "source": "https://mesoscope.scripps.edu/explorer/examples/cellpack_feb2024_exosome.bcif",
+      "chains": [
+        "Ae"
+      ],
+      "anchor": "centroid",
+      "center": [
+        0,
+        0,
+        0
+      ],
+      "atoms": 11439,
+      "translation": [
+        -1.37,
+        -0.59,
+        2.8
+      ],
+      "euler": [
+        -138.338,
+        -21.762,
+        119.665
+      ]
+    },
+    {
+      "file": "PPIA.bcif",
+      "ingredient": "PPIA",
+      "label": "PPIA",
+      "source": "https://mesoscope.scripps.edu/explorer/examples/cellpack_feb2024_exosome.bcif",
+      "chains": [
+        "Af"
+      ],
+      "anchor": "centroid",
+      "center": [
+        0,
+        0,
+        0
+      ],
+      "atoms": 1360,
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "euler": [
+        -87.164,
+        -68.357,
+        149.771
+      ]
+    },
+    {
+      "file": "PDCD6IPDimer.bcif",
+      "ingredient": "PDCD6IPDimer",
+      "label": "PDCD6IPDimer",
+      "source": "https://mesoscope.scripps.edu/explorer/examples/cellpack_feb2024_exosome.bcif",
+      "chains": [
+        "Ag"
+      ],
+      "anchor": "centroid",
+      "center": [
+        0,
+        0,
+        0
+      ],
+      "atoms": 5486,
+      "translation": [
+        1.92,
+        -3.75,
+        20.47
+      ],
+      "euler": [
+        111.678,
+        2.041,
+        29.011
+      ]
+    },
+    {
+      "file": "PDCD6IP.bcif",
+      "ingredient": "PDCD6IP",
+      "label": "PDCD6IP",
+      "source": "https://mesoscope.scripps.edu/explorer/examples/cellpack_feb2024_exosome.bcif",
+      "chains": [
+        "Ah"
+      ],
+      "anchor": "centroid",
+      "center": [
+        0,
+        0,
+        0
+      ],
+      "atoms": 5486,
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "euler": [
+        100.983,
+        10.395,
+        -151.182
+      ]
+    },
+    {
+      "file": "TSG101.bcif",
+      "ingredient": "TSG101",
+      "label": "TSG101",
+      "source": "https://mesoscope.scripps.edu/explorer/examples/cellpack_feb2024_exosome.bcif",
+      "chains": [
+        "Ai"
+      ],
+      "anchor": "centroid",
+      "center": [
+        0,
+        0,
+        0
+      ],
+      "atoms": 1758,
+      "translation": [
+        -30.26,
+        -10.96,
+        2.39
+      ],
+      "euler": [
+        -85.31,
+        -17.612,
+        -81.568
+      ]
+    },
+    {
+      "file": "EIF2C2.bcif",
+      "ingredient": "EIF2C2",
+      "label": "EIF2C2",
+      "source": "https://mesoscope.scripps.edu/explorer/examples/cellpack_feb2024_exosome.bcif",
+      "chains": [
+        "Aj"
+      ],
+      "anchor": "centroid",
+      "center": [
+        0,
+        0,
+        -0.001
+      ],
+      "atoms": 6755,
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "euler": [
+        119.128,
+        -59.344,
+        25.61
+      ]
+    },
+    {
+      "file": "SDCBP.bcif",
+      "ingredient": "SDCBP",
+      "label": "SDCBP",
+      "source": "https://mesoscope.scripps.edu/explorer/examples/cellpack_feb2024_exosome.bcif",
+      "chains": [
+        "Ak"
+      ],
+      "anchor": "centroid",
+      "center": [
+        0,
+        0,
+        0
+      ],
+      "atoms": 2454,
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "euler": [
+        71.074,
+        -37.39,
+        11.762
+      ]
+    },
+    {
+      "file": "YWHAZ.bcif",
+      "ingredient": "YWHAZ",
+      "label": "YWHAZ",
+      "source": "https://mesoscope.scripps.edu/explorer/examples/cellpack_feb2024_exosome.bcif",
+      "chains": [
+        "Al"
+      ],
+      "anchor": "centroid",
+      "center": [
+        0,
+        0,
+        0
+      ],
+      "atoms": 3698,
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "euler": [
+        9.765,
+        47.031,
+        -46.091
+      ]
+    },
+    {
+      "file": "YWHAE.bcif",
+      "ingredient": "YWHAE",
+      "label": "YWHAE",
+      "source": "https://mesoscope.scripps.edu/explorer/examples/cellpack_feb2024_exosome.bcif",
+      "chains": [
+        "Am"
+      ],
+      "anchor": "centroid",
+      "center": [
+        0,
+        0,
+        0
+      ],
+      "atoms": 4028,
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "euler": [
+        -88.522,
+        -2.294,
+        10.801
+      ]
+    },
+    {
+      "file": "EEF1A1tRNA.bcif",
+      "ingredient": "EEF1A1tRNA",
+      "label": "EEF1A1tRNA",
+      "source": "https://mesoscope.scripps.edu/explorer/examples/cellpack_feb2024_exosome.bcif",
+      "chains": [
+        "An"
+      ],
+      "anchor": "centroid",
+      "center": [
+        0,
+        0,
+        0
+      ],
+      "atoms": 5984,
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "euler": [
+        -87.566,
+        46.721,
+        -110.646
+      ]
+    },
+    {
+      "file": "EEF1A1.bcif",
+      "ingredient": "EEF1A1",
+      "label": "EEF1A1",
+      "source": "https://mesoscope.scripps.edu/explorer/examples/cellpack_feb2024_exosome.bcif",
+      "chains": [
+        "Ao"
+      ],
+      "anchor": "centroid",
+      "center": [
+        0,
+        0,
+        0
+      ],
+      "atoms": 5984,
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "euler": [
+        -94.131,
+        39.036,
+        67.701
+      ]
+    },
+    {
+      "file": "EEF2.bcif",
+      "ingredient": "EEF2",
+      "label": "EEF2",
+      "source": "https://mesoscope.scripps.edu/explorer/examples/cellpack_feb2024_exosome.bcif",
+      "chains": [
+        "Ap"
+      ],
+      "anchor": "centroid",
+      "center": [
+        0,
+        0,
+        0
+      ],
+      "atoms": 6410,
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "euler": [
+        12.653,
+        14.928,
+        170.84
+      ]
+    },
+    {
+      "file": "miRNA.bcif",
+      "ingredient": "miRNA",
+      "label": "miRNA",
+      "source": "https://mesoscope.scripps.edu/explorer/examples/cellpack_feb2024_exosome.bcif",
+      "chains": [
+        "Aq"
+      ],
+      "anchor": "centroid",
+      "center": [
+        0,
+        0,
+        0
+      ],
+      "atoms": 6550,
+      "translation": [
+        0.4,
+        -0.73,
+        -1.01
+      ],
+      "euler": [
+        -128.756,
+        -6.384,
+        20.822
+      ]
+    },
+    {
+      "file": "ARNm.bcif",
+      "ingredient": "ARNm",
+      "label": "ARNm",
+      "source": "https://mesoscope.scripps.edu/explorer/examples/cellpack_feb2024_exosome.bcif",
+      "chains": [
+        "Ar"
+      ],
+      "anchor": "centroid",
+      "center": [
+        0,
+        0,
+        0
+      ],
+      "atoms": 451,
+      "translation": [
+        7.56,
+        0,
+        16.34
+      ],
+      "euler": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "skipped": [
+    {
+      "ingredient": "ALB",
+      "why": "its file cannot be read: No source fetches pdb entries here."
+    },
+    {
+      "ingredient": "IgG",
+      "why": "its file cannot be read: No source fetches pdb entries here."
+    },
+    {
+      "ingredient": "IgA",
+      "why": "its file cannot be read: No source fetches pdb entries here."
+    },
+    {
+      "ingredient": "FG",
+      "why": "its file cannot be read: No source fetches pdb entries here."
+    },
+    {
+      "ingredient": "SERPINA1",
+      "why": "its file cannot be read: No source fetches pdb entries here."
+    },
+    {
+      "ingredient": "AGO2",
+      "why": "its file cannot be read: No source fetches pdb entries here."
+    },
+    {
+      "ingredient": "catalase",
+      "why": "its file cannot be read: No source fetches pdb entries here."
+    }
+  ]
+}
