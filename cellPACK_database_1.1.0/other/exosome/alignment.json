@@ -2,6 +2,29 @@
   "note": "Atoms turned about `center` (the point drawn at a copy, in the source file's frame) and shifted by `translation`, written centred on it: translation + R·(atom − center). Use the file with :anchor origin to draw the aligned pose, turn and shift; with :anchor centroid (the default) a copy shows the turn only.",
   "structures": [
     {
+      "file": "ALB.bcif",
+      "ingredient": "ALB",
+      "label": "Serum albumin",
+      "source": "/data/s-1E7I",
+      "anchor": "centroid",
+      "center": [
+        25.535,
+        9.42,
+        19.826
+      ],
+      "atoms": 4665,
+      "translation": [
+        -3.78,
+        3.28,
+        -0.02
+      ],
+      "euler": [
+        -92.627,
+        1.221,
+        119.776
+      ]
+    },
+    {
       "file": "TF.bcif",
       "ingredient": "TF",
       "label": "Serotransferrin",
@@ -22,6 +45,98 @@
         -177.325,
         -22.727,
         91.445
+      ]
+    },
+    {
+      "file": "IgG.bcif",
+      "ingredient": "IgG",
+      "label": "IgG",
+      "source": "/data/s-1IGT",
+      "anchor": "centroid",
+      "center": [
+        -0.072,
+        -17.39,
+        8.293
+      ],
+      "atoms": 12956,
+      "translation": [
+        -2.03,
+        13.43,
+        0.19
+      ],
+      "euler": [
+        -121.972,
+        44.94,
+        -57.745
+      ]
+    },
+    {
+      "file": "IgA.bcif",
+      "ingredient": "IgA",
+      "label": "Immunoglobulin alpha",
+      "source": "/data/s-2QTJ",
+      "anchor": "centroid",
+      "center": [
+        -18.976,
+        -38.299,
+        -40.628
+      ],
+      "atoms": 2756,
+      "translation": [
+        12.71,
+        3.51,
+        -2.05
+      ],
+      "euler": [
+        -9.241,
+        -5.917,
+        -78.321
+      ]
+    },
+    {
+      "file": "FG.bcif",
+      "ingredient": "FG",
+      "label": "Fibrinogen",
+      "source": "/data/s-1M1J",
+      "anchor": "centroid",
+      "center": [
+        -170.59,
+        3.095,
+        -71.872
+      ],
+      "atoms": 16117,
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "euler": [
+        87.407,
+        2.092,
+        29.712
+      ]
+    },
+    {
+      "file": "SERPINA1.bcif",
+      "ingredient": "SERPINA1",
+      "label": "Alpha-1-antitrypsin",
+      "source": "/data/s-1PSI",
+      "anchor": "centroid",
+      "center": [
+        14.062,
+        0.013,
+        22.738
+      ],
+      "atoms": 2956,
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "euler": [
+        55.558,
+        -22.022,
+        -18.85
       ]
     },
     {
@@ -68,6 +183,29 @@
         -120.551,
         -7.388,
         -121.199
+      ]
+    },
+    {
+      "file": "AGO2.bcif",
+      "ingredient": "AGO2",
+      "label": "Protein argonaute-2",
+      "source": "/data/s-5AWH",
+      "anchor": "centroid",
+      "center": [
+        -1.822,
+        -4.189,
+        16.662
+      ],
+      "atoms": 13805,
+      "translation": [
+        14.09,
+        11.98,
+        1.31
+      ],
+      "euler": [
+        64.599,
+        -14.549,
+        -60.434
       ]
     },
     {
@@ -770,6 +908,29 @@
         0,
         0,
         0
+      ]
+    },
+    {
+      "file": "catalase.bcif",
+      "ingredient": "catalase",
+      "label": "catalse",
+      "source": "/data/s-8CAT",
+      "anchor": "centroid",
+      "center": [
+        -50,
+        78.038,
+        104.262
+      ],
+      "atoms": 8296,
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "euler": [
+        -20.1,
+        -17.814,
+        175.536
       ]
     }
   ]
